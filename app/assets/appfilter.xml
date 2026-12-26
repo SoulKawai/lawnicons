@@ -112,6 +112,8 @@
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay30}" drawable="themed_icon_calendar_30" name="KashCal" />
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay31}" drawable="themed_icon_calendar_31" name="KashCal" />
   <!-- Lawnicons -->
+  <item component="ComponentInfo{com.garena.game.ffi/com.dts.freefireth.FFMainActivity}" drawable="free_fire_india" name="Free Fire India" />
+  <item component="ComponentInfo{cobos.svgviewer/cobos.svgviewer.mainView.views.MainActivity}" drawable="icon_1077" name="SVG Viewer" />
   <item component="ComponentInfo{com.krafton.bgmilite/com.epicgames.ue4.SplashActivity}" drawable="bgmi_air_zara" name="BGMI Air" />
   <item component="ComponentInfo{com.android.LMC83_R3/com.android.camera.CameraLauncher}" drawable="lmc8_3_zara" name="LMC8.3" />
   <item component="ComponentInfo{com.moto.iconpack/com.moto.iconpack.MainActivity}" drawable="theme_zara" name="Theme" />
