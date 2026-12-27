@@ -112,6 +112,7 @@
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay30}" drawable="themed_icon_calendar_30" name="KashCal" />
   <item drawableIgnore="true" component="ComponentInfo{org.onekash.kashcal/org.onekash.kashcal.MainActivityDay31}" drawable="themed_icon_calendar_31" name="KashCal" />
   <!-- Lawnicons -->
+  <item component="ComponentInfo{com.motorola.touchshare/com.motorola.touchshare.quick.app.QuickDropLauncherActivityAlias}" drawable="quick_drop" name="Quick Drop" />
   <item component="ComponentInfo{org.lsposed.lsprivilege/org.lsposed.lsprivilege.ui.MainActivity}" drawable="lsprivilege" name="LSPrivilege" />
   <item component="ComponentInfo{com.sukisu.nova/com.sukisu.nova.ui.jtrncdxzsyqActivityAliasDefaultStatic}" drawable="sukisu_nova" name="SukiSU Nova" />
   <item component="ComponentInfo{volumebooster.sound.loud.speaker.booster/volumebooster.sound.loud.speaker.booster.splash.SplashActivity}" drawable="xbooster___volume_booster" name="XBooster - Volume Booster" />
